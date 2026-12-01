@@ -1,0 +1,2 @@
+# eligo-kamera
+Symbolrechnen Übungsprogramm
